@@ -1,0 +1,11 @@
+build/
+*.exe
+*.apk
+*.zip
+*.log
+*.bin
+*.pdb
+*.user
+.vs/
+VLC/
+__pycache__/
